@@ -1,0 +1,175 @@
+@import './base.css';
+
+#app {
+    width: 100%;
+    height: 100vh;
+    user-select: none;
+    background-color: var(--bg-secondary);
+}
+
+.texture-root {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-tools {
+    width: 100%;
+    height: 50px;
+    background-color: var(--primary-50);
+    box-shadow: 0px 1px 24px 6px rgb(0 0 0 / 15%);
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.content-root {
+    padding: 10px;
+    width: 100%;
+    height: calc(100% - 50px);
+    display: flex;
+}
+
+.file-list {
+    width: 210px;
+    height: 100%;
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.3);
+    /* 容器统一阴影 */
+    border-radius: 10px;
+    /* 可选：添加圆角增强整体感 */
+}
+
+.file-list .title {
+    width: 100%;
+    /* height: 40px; */
+    background-color: var(--primary-200);
+    border-radius: 10px 10px 0px 0px;
+    display: flex;
+    align-items: center;
+    line-height: 40px;
+    padding-left: 10px;
+    font-size: 14px;
+    color: var(--primary-500)
+}
+
+.file-list .list {
+    padding: 0px 5px;
+    height: calc(100% - 40px);
+    background-color: #fff;
+    border-radius: 0px 0px 10px 10px;
+}
+
+.main-controller {
+    display: flex;
+    /* 启用flex布局 */
+    flex: 1;
+    position: relative;
+    margin-left: 0px;
+    background-color: white;
+    border-radius: 10px;
+
+}
+
+.main-controller .canvas-container {
+    position: absolute;
+    top: 5px;
+    bottom: 5px;
+    left: 5px;
+    right: 250px;
+    overflow: auto;
+    margin: 5px;
+}
+
+.main-controller #canvas-draw {
+    position: absolute !important;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+
+}
+
+.main-controller .tools-container {
+    position: absolute;
+    top: 5px;
+    bottom: 5px;
+    left: calc(100% - 245px);
+    right: 5px;
+    display: flex;
+    width: 250px;
+    height: 100%;
+    padding-top: 5px;
+    padding-right: 5px;
+    flex-direction: column;
+}
+
+
+.from-inpit {
+    border: 1px solid var(--primary-200);
+    padding: 5px 5px;
+    border-radius: 5px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: space-between;
+}
+
+.input-group:not(:last-child) {
+    margin-bottom: 5px;
+}
+
+.input-group span {
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.scale-container {
+    position: absolute;
+    z-index: 999;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ececf4;
+    border-radius: 10px;
+    padding: 10px 10px;
+}
+
+.scale-container .title {
+    font-size: 14px;
+    width: 60px;
+    text-align: center;
+}
+
+
+
+
+
+.rect-title {
+    background-color: var(--primary-200);
+    border-radius: 5px;
+    padding: 10px;
+    margin-right: 5px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: var(--primary-500);
+    line-height: 20px;
+}
+
+.rect-container {
+    overflow: auto;
+    flex: 1;
+}
+
+.rect-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

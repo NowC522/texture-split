@@ -1,0 +1,122 @@
+:root {
+  /* 主色调 - 神秘白系列（低饱和冷调白，带微妙蓝灰调） */
+  --primary-50: #f8fafc;
+  /* 极浅冷白 - 主背景 */
+  --primary-100: #f1f5f9;
+  /* 浅冷白 - 卡片背景 */
+  --primary-200: #e2e8f0;
+  /* 白灰色 - 分隔线/边框 */
+  --primary-300: #cbd5e1;
+  /* 冷调银白 - 次要元素 */
+  --primary-400: #94a3b8;
+  /* 浅灰蓝 - 图标/次要文本 */
+  --primary-500: #64748b;
+  /* 中灰蓝 - 主要文本/常规元素 */
+  --primary-600: #475569;
+  /* 深灰蓝 - 强调文本 */
+  --primary-700: #334155;
+  /* 暗灰蓝 - 重要标记 */
+  --primary-800: #1e293b;
+  /* 近黑灰蓝 - 特殊强调 */
+  --primary-900: #0f172a;
+  /* 深黑蓝灰 - 极少使用的强对比 */
+
+  /* 辅助色 - 神秘紫/靛蓝（增强神秘感） */
+  --secondary-50: #faf5ff;
+  /* 浅紫白 - 特殊区块背景 */
+  --secondary-100: #f3e8ff;
+  /* 淡紫 - 悬停背景 */
+  --secondary-200: #e9d5ff;
+  /* 浅紫 - 次要高亮 */
+  --secondary-300: #d8b4fe;
+  /* 中浅紫 - 边框/图标 */
+  --secondary-400: #c084fc;
+  /* 亮紫 - 互动元素 */
+  --secondary-500: #a855f7;
+  /* 标准紫 - 强调按钮 */
+  --secondary-600: #9333ea;
+  /* 深紫 - 活跃状态 */
+  --secondary-700: #7e22ce;
+  /* 暗紫 - 重要元素 */
+  --secondary-800: #6b21a8;
+  /* 深暗紫 - 特殊标记 */
+  --secondary-900: #581c87;
+  /* 近黑紫 - 强烈对比 */
+
+  /* 点缀色 - 冷调青绿（增加神秘感层次） */
+  --accent-500: #0d9488;
+  /* 深青绿 - 关键交互点 */
+  --accent-700: #0f766e;
+  /* 暗青绿 - 强调状态 */
+
+  /* 功能色 - 低饱和处理，保持神秘氛围 */
+  --success-500: #166534;
+  /* 深绿（低饱和） */
+  --warning-500: #92400e;
+  /* 深橙（低饱和） */
+  --error-500: #7f1d1d;
+  /* 深红（低饱和） */
+  --info-500: #1e40af;
+  /* 深蓝（低饱和） */
+
+  /* 语义化变量 */
+  --text-primary: var(--primary-800);
+  /* 主要文本（深灰蓝） */
+
+  --text-tertiary: var(--primary-400);
+  /*  tertiary文本（浅灰蓝） */
+  --bg-primary: var(--primary-50);
+  /* 主背景（极浅冷白） */
+  --bg-secondary: var(--primary-100);
+  /* 次要背景（浅冷白） */
+  --border-primary: var(--primary-200);
+  /* 边框（白灰色） */
+  --shadow-color: rgba(15, 23, 42, 0.08);
+  /* 阴影（低饱和黑灰） */
+}
+
+:root {
+  --color-background: var(--primary-50);
+  --color-text: var(--primary-500);
+  --text-secondary: var(--primary-600);
+  /* 次要文本（中灰蓝） */
+  --color-button: var()
+}
+
+
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+ul {
+  list-style: none;
+}
+
+body {
+  min-height: 100vh;
+  min-width: 100vh;
+  /* color: var(--color-text); */
+  background: var(--color-background);
+  line-height: 1.6;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

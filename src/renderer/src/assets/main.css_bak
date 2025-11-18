@@ -1,0 +1,195 @@
+@import './base.css';
+
+#app {
+  width: 100%;
+  height: 100vh;
+  user-select: none;
+}
+
+code {
+  font-weight: 600;
+  padding: 3px 5px;
+  border-radius: 2px;
+  /* background-color: var(--color-background-mute); */
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    SF Mono,
+    Menlo,
+    Consolas,
+    Liberation Mono,
+    monospace;
+  font-size: 85%;
+}
+
+
+.texture-root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+.texture-root .left-draw {
+  width: 220px;
+  height: 100%;
+  padding: 15px 5px 10px 5px;
+  border-right: 1px solid #96969639;
+}
+
+.left-draw .aButton {
+  cursor: pointer;
+  background-color: var(--secondary-600);
+  /* 深紫底色，神秘且有分量 */
+  color: var(--primary-50);
+  /* 极浅冷白文字，高对比度确保可读性 */
+  border: 1px solid var(--secondary-700);
+  /* 暗紫边框，强化轮廓同时不突兀 */
+  display: block;
+  text-align: center;
+  border-radius: 50px;
+  padding: 2% 0px 2px 0px;
+}
+
+.aButton:hover {
+  background-color: var(--secondary-700);
+  /* 暗紫加深，增强交互反馈 */
+  /* transform: translateY(-1px); */
+  /* 微抬升效果，提升精致感 */
+  box-shadow: 0 3px 6px var(--shadow-color);
+}
+
+.scale-ctrl {
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.scale-ctrl span {
+  font-size: 14px;
+}
+
+.scale-btn {
+  height: 30px;
+  width: 30px;
+  font-size: 20px;
+  cursor: pointer;
+  background-color: var(--secondary-600);
+  /* 深紫底色，神秘且有分量 */
+  fill: var(--primary-50);
+  /* 极浅冷白文字，高对比度确保可读性 */
+  border: 1px solid var(--secondary-700);
+  /* 暗紫边框，强化轮廓同时不突兀 */
+  text-align: center;
+  border-radius: 5px;
+  padding: 5px 5px 5px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scale-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.scale-btn:disabled {
+  background-color: var(--primary-400);
+  border: 1px solid var(--primary-400);
+}
+
+.scale-btn:disabled:hover {
+  background-color: var(--primary-400);
+  box-shadow: none;
+}
+
+.scale-btn:hover {
+  background-color: var(--secondary-700);
+  /* 暗紫加深，增强交互反馈 */
+  /* transform: translateY(-1px); */
+  /* 微抬升效果，提升精致感 */
+  box-shadow: 0 3px 6px var(--shadow-color);
+}
+
+
+.from-inpit {
+  margin-top: 10px;
+  border: 1px solid var(--primary-200);
+  padding: 5px 5px;
+  border-radius: 5px;
+}
+
+.input-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.input-group:not(:last-child) {
+  margin-bottom: 5px;
+}
+
+.input-group span {
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+.number-input {
+  width: 140px;
+  padding: 0px 5px;
+  background-color: var(--primary-50);
+  /* 极浅冷白背景，与页面融合 */
+  color: var(--primary-800);
+  /* 近黑灰蓝文字，确保清晰可读 */
+  border: 1px solid var(--primary-200);
+  /* 白灰色边框，弱化但明确边界 */
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.number-input:disabled {
+  color: var(--primary-300)
+}
+
+/* 聚焦状态（突出交互性） */
+.number-input:focus {
+  outline: none;
+  border-color: var(--secondary-400);
+  /* 亮紫色边框，神秘色调的焦点提示 */
+  box-shadow: 0 0 0 2px rgba(192, 132, 252, 0.1);
+  /* 淡紫光晕，增强聚焦感 */
+}
+
+/* 悬停状态 */
+.number-input:hover {
+  border-color: var(--primary-300);
+  /* 冷调银白边框，微妙反馈 */
+}
+
+.texture-root .canvas {
+  flex: 1;
+  margin: 5px;
+  border: 1px solid var(--primary-200);
+  overflow: auto;
+}
+
+@media (max-width: 720px) {
+  .text {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 620px) {
+  .versions {
+    display: none;
+  }
+}
+
+@media (max-width: 350px) {
+
+  .tip,
+  .actions {
+    display: none;
+  }
+}
