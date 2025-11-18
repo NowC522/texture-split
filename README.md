@@ -1,4 +1,4 @@
-# wpk-texture-split
+# texture-split
 
 An Electron application with Vue and TypeScript
 
